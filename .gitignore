@@ -1,0 +1,20 @@
+### Maven ###
+target/
+.settings/org.eclipse.jdt.core.prefs
+
+
+### Eclipse ###
+.classpath
+.project
+.settings/
+bin/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+screenshots/
+
+
+reports/
+test-output/
